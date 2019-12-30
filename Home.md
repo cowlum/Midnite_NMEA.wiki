@@ -8,3 +8,9 @@ midnite@raspberrypi:~/python_scripts/nmeahp33a $ sudo systemctl disable gpsd.soc
 midnite@raspberrypi:~/python_scripts/nmeahp33a $ sudo gpsd /dev/gps -F /var/run/gpsd.sock
 midnite@raspberrypi:~/python_scripts/nmeahp33a $ sudo netstat -apn | grep 2947
 
+SYSTEMD restart intervals on failure
+
+[Service]
+Restart=always
+StartLimitInterval=90
+StartLimitBurst=3
