@@ -16,3 +16,9 @@ network={
 * assh-copy-id pi@192.168.0.177
 * ansible-playbook -i hosts os-midnite.yaml -l midnite
 * ansible-playbook -i hosts py-midnite.yaml -l midnite
+* ansible-playbook -i ../hosts wifi/pi_wifi.yml -l midnite
+* reboot and connect to midnite
+* ssh-copy-id pi@10.0.0.1
+* ansible-playbook -i hosts ro-midnite.yaml -l midnite_wifi
+
+*done 
