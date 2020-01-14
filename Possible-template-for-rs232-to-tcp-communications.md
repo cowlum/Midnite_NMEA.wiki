@@ -1,3 +1,4 @@
+{code}
 import asyncio
 import pynmea2 
 import configparser
@@ -63,3 +64,4 @@ tasks = [
 loop.run_until_complete(tasks)
 loop.run_forever()
 loop.close()
+{code}
