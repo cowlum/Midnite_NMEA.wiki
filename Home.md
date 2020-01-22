@@ -14,3 +14,8 @@ SYSTEMD restart intervals on failure
 Restart=always
 StartLimitInterval=90
 StartLimitBurst=3
+
+
+Enable and Disable overlay
+
+http://wiki.glidernet.org/wiki:prevent-sd-card-corruption
