@@ -19,3 +19,12 @@ StartLimitBurst=3
 Enable and Disable overlay
 
 http://wiki.glidernet.org/wiki:prevent-sd-card-corruption
+
+check read only
+
+awk '{print $7}' /sys/block/mmcblk0/stat
+
+Preform a few more hardening steps
+
+https://medium.com/swlh/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79
+
