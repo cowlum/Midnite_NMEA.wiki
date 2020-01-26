@@ -28,3 +28,14 @@ Preform a few more hardening steps
 
 https://medium.com/swlh/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79
 
+
+
+
+TODO Ansible
+
+
+@reboot sudo stty -F /dev/hp33a 38400
+@reboot sudo stty -F /dev/vhf 4800
+
+add 99-perm udev rules
+change ownership on ttyusb1
