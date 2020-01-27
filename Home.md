@@ -43,3 +43,36 @@ change ownership on ttyusb1
 
 TCP to serial
 https://techtinkering.com/2013/04/02/connecting-to-a-remote-serial-port-over-tcpip/
+
+
+PYSERIAL
+Serial<id=0xa81c10, open=False>(port='COM1', baudrate=19200, bytesize=8, parity='N',
+˓→stopbits=1, timeout=None, xonxoff=0, rtscts=0)
+
+3.1.1 Native ports
+class serial.Serial
+__init__(port=None, baudrate=9600, bytesize=EIGHTBITS, parity=PARITY_NONE, stopbits=STOPBITS_ONE, timeout=None, xonxoff=False, rtscts=False, write_timeout=None,
+dsrdtr=False, inter_byte_timeout=None, exclusive=None)
+Parameters
+• port – Device name or None.
+• baudrate (int) – Baud rate such as 9600 or 115200 etc.
+• bytesize – Number of data bits. Possible values: FIVEBITS, SIXBITS,
+SEVENBITS, EIGHTBITS
+• parity – Enable parity checking. Possible values: PARITY_NONE, PARITY_EVEN,
+PARITY_ODD PARITY_MARK, PARITY_SPACE
+• stopbits – Number of stop bits. Possible values: STOPBITS_ONE,
+STOPBITS_ONE_POINT_FIVE, STOPBITS_TWO
+• timeout (float) – Set a read timeout value.
+• xonxoff (bool) – Enable software flow control.
+• rtscts (bool) – Enable hardware (RTS/CTS) flow control.
+• dsrdtr (bool) – Enable hardware (DSR/DTR) flow control.
+• write_timeout (float) – Set a write timeout value.
+• inter_byte_timeout (float) – Inter-character timeout, None to disable (default).
+
+
+
+NMEA requires
+Baud rate 4800
+Data bits 8 (d7 = 0)
+Parity None
+Stop bits One 
