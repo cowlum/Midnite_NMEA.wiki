@@ -39,3 +39,7 @@ TODO Ansible
 
 add 99-perm udev rules
 change ownership on ttyusb1
+
+
+TCP to serial
+https://techtinkering.com/2013/04/02/connecting-to-a-remote-serial-port-over-tcpip/
